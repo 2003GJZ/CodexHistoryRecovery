@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex History Recovery"
+  short_description: "Recover missing Codex Desktop conversations, projects, and archived threads"
+  default_prompt: "Audit and repair my local Codex Desktop history. Restore missing project conversations, merge old .codex history if needed, and fix archived-thread path conflicts."
